@@ -1,0 +1,461 @@
+@charset "utf-8";
+
+html,body{
+    font-size: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #1a1a1a;
+    background-color: #f7f6fb;
+}
+body,div,p,h1,h2,h3,h4,ul,figure{
+    margin: 0;
+    padding: 0;
+}
+p,li{
+    line-height: 1.8;
+}
+img{
+    width: 100%;
+    height: auto;
+}
+a{
+    color: #1a1a1a;
+}
+a:hover{
+    color: #136bc3;
+}
+a:active{
+    color: #125eab;
+}
+.img-responsive{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* 共通の見出し */
+main{
+    margin-bottom: 1rem;
+    font-weight: bold;
+    font-size: 1.6rem;
+}
+.container{
+    margin: 0 auto;
+    padding-left: 10px;
+    padding-right: 10px;
+    max-width: 1000px;
+}
+
+/* ヘッダー */
+header{
+    background-color: #1a1a1a;
+}
+.header-inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-logo{
+    padding-top: 35px;
+    width: auto;
+    height: 100px;
+    img{
+        height: 60%;
+        width: auto;
+    }
+}
+.menu-btn{
+    padding: 10px 0;
+    border: 1px solid #1a1a1a;
+    border-radius: 4px;
+    width: 33px;
+    height: 33px;
+    background: url(image/hamburger.png) no-repeat center center;
+    background-size: contain;
+}
+@media screen and (min-width: 768px) {
+    .header-logo{
+        padding-top: 40px;
+        width: auto;
+        height: 80px;
+        img{
+        height: 90%;
+        width: auto;
+    }
+    }
+    .menu-btn{
+        display: none;
+    }
+}
+
+/* ナビゲーション */
+nav{
+    background-color: #1a1a1a;
+}
+.navbar{
+    display: none;
+    list-style-type: none;
+}
+.navbar a{
+    display: block;
+    padding: 1.0rem 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: #f7f6fb;
+    text-decoration: none;
+    font-size: 1.7em;
+}
+.navbar li a::after{
+    border-bottom: solid 2px #136bc3;
+    bottom: 0;
+    content: "";
+    display: block;
+    transition: all .2s ease-in;
+    width: 0;
+}
+.navbar li a:hover::after{
+    width: 100%;
+}
+
+@media screen and (min-width: 768px) {
+    .navbar{
+        display: flex !important;
+    }
+    .navbar li{
+        flex: 1 1 auto;
+        text-align: center;
+    }
+    .navbar a.nav-current{
+        background-color: #136bc3;
+    }
+}
+
+/* メインエリア基本レイアウト */
+main{
+    padding-top: 130px;
+    padding-bottom: 130px;
+    background-color: #f7f6fb;
+}
+
+@media screen and (min-width: 768px) {
+    main{
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+}
+
+/* フッター */
+footer{
+    background-color: #1a1a1a;
+    font-size: 1.4em;
+    color: #f7f6fb;
+}
+.footer-container{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.footer-nav{
+    list-style-type: none;
+}
+.footer-nav li{
+    display: inline;
+    padding: 0 1rem 0 0;
+}
+.footer-nav a{
+    color: #f7f6fb;
+    text-decoration: none;
+}
+.footer-nav a:hover{
+    opacity: 0.5;
+}
+
+
+/* index　トップページ */
+
+/* 見出し */
+.home-h2{
+    margin: 100px 0 10px 0;
+    color: #136bc3;
+    font-size: 4.0em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-align: start;
+}
+.a-color{
+    color: #136bc3;
+}
+
+@media screen and (min-width: 768px) {
+    .home-h2{
+        margin: 200px 0 10px 0;
+    }
+}
+
+/* キービジュアル */
+.home-keyvisual{
+    padding-top: 20px;
+}
+
+@media screen and (min-width: 768px) {
+   .home-keyvisual{
+        padding-top: 50px;
+    } 
+}
+
+/* キャッチコピー */
+.home-maincopy{
+    text-align: center;
+    font-size: 1.9em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+@media screen and (min-width: 768px) {
+    .home-maincopy{
+        font-size: 3.0em;
+       padding: 300px 0 100px;
+    }
+    }
+
+/* お知らせ */
+.home-news{
+    padding: 30px;
+    background-color: #f7f6fb;
+    border: 8px solid #136bc3;
+    float: left;
+    margin: 0px 0 8px 8px;
+}
+
+.wrapper{
+    overflow: hidden;
+}
+.news-img{
+    border: none;
+    margin-top: -5.3vh;
+}
+.new{
+    display: flex;
+    flex-flow: column;
+}
+
+@media screen and (min-width: 768px) {
+    .new{
+        flex-flow: row;
+    }
+    .news{
+    height: 17.5vh;
+    }
+}
+
+/* 商品 */
+.home-goods{
+    display: flex;
+    flex-flow: column;
+}
+.home-goods li{
+    flex: 1 1 auto;
+    margin: 0 2px 4px 2px;
+    list-style-type: none;
+}
+
+@media screen and (min-width: 768px) {
+    .home-goods{
+        flex-flow: row;
+    }
+    .goods{
+        width: 230px;
+        height: 230px;
+    }
+}
+
+.home-goods a{
+    color: #1a1a1a;
+    text-decoration: none;
+}
+.home-goods figure:hover{
+    opacity: 0.5;
+}
+.home-goods figcaption{
+    padding-bottom: 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* 動画 */
+.youtube {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+.youtube iframe {
+  width: 100%;
+  height: 100%;
+}
+
+/* moreボタン */
+.more-button{
+    display: block;
+    width: 250px;
+    margin: 50px auto;
+    padding: 0.6rem 0;
+    background-color: #136bc3;
+    border-radius: 100px;
+    border: solid 1px #1a1a1a;
+    text-align: center;
+    text-decoration: none;
+    color: #f7f6fb;
+    font-size: 2.0rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.more-button:hover{
+    background-color: #125eab;
+    color: #e5e4e9;
+}
+
+/* カミングスーン */
+.coming{
+    text-align: center;
+    font-size: 5.0em;
+    padding: 139px;
+}
+
+/* スムーススクロール */
+.back-btn {
+	background-color: #0b68c6;
+	border-radius: 50px;
+	bottom: 20px;
+	height: 50px;
+	line-height: 50px;
+	position: fixed;
+	right: 20px;
+	text-align: center;
+	transform: translateX(-50%);
+	width: 120px;
+    border: solid 1px #1a1a1a;
+}
+.back-btn a {
+	border-radius: 50px;
+	color: #f2f2f2;
+	cursor: pointer;
+	display: block;
+	height: 100%;
+	transition: .3s;
+	width: 100%;
+    text-decoration: none;
+}
+
+.back-btn a:hover {
+	background-color: #1a1a1a;
+	color: #f2f2f2;
+    border: solid 1px #1a1a1a;
+}
+
+.home{
+    margin-top: 350px;
+}
+
+/* スクロール */
+/*スクロールダウン全体の場所*/
+.scrolldown4{
+    /*描画位置※位置は適宜調整してください*/
+	position:absolute;
+	bottom:1%;
+	right:50%;
+    /*矢印の動き1秒かけて永遠にループ*/
+	animation: arrowmove 2s ease-in-out infinite;
+}
+
+/*下からの距離が変化して全体が下→上→下に動く*/
+@keyframes arrowmove{
+      0%{bottom:1%;}
+      50%{bottom:3%;}
+     100%{bottom:1%;}
+ }
+
+/*Scrollテキストの描写*/
+.scrolldown4 span{
+    /*描画位置*/
+	position: absolute;
+	left:-20px;
+	bottom:10px;
+    /*テキストの形状*/
+	color: #136bc3;
+	font-size: 1.5rem;
+	letter-spacing: 0.1em;
+	/*縦書き設定*/
+	-ms-writing-mode: tb-rl;
+    -webkit-writing-mode: vertical-rl;
+    writing-mode: vertical-rl;
+}
+
+/* 矢印の描写 */
+.scrolldown4:before {
+    content: "";
+    /*描画位置*/
+    position: absolute;
+    bottom: 0;
+    right: -6px;
+    /*矢印の形状*/
+    width: 2px;
+    height: 20px;
+    background: #136bc3;
+    transform: skewX(-31deg);
+}
+
+.scrolldown4:after{
+	content:"";
+    /*描画位置*/
+	position: absolute;
+	bottom:0;
+	right:0;
+    /*矢印の形状*/
+	width:2px;
+	height: 50px;
+	background:#136bc3;
+}
+
+/*== ボタン共通設定 */
+.btn{
+    /*アニメーションの起点とするためrelativeを指定*/
+    position: relative;
+	overflow: hidden;
+    /*ボタンの形状*/
+	text-decoration: none;
+	/* display: inline-block; */
+   	border: 1px solid #1a1a1a;/* ボーダーの色と太さ */
+    text-align: center;
+    outline: none;
+    /*アニメーションの指定*/   
+    transition: ease .2s;
+}
+
+/*ボタン内spanの形状*/
+.btn span {
+	position: relative;
+	z-index: 3;/*z-indexの数値をあげて文字を背景よりも手前に表示*/
+	color:#e5e4e9;
+}
+
+.btn:hover span{
+	color:#e5e4e9;
+}
+
+/*== 背景が流れる（左から右） */
+.bgleft:before {
+ 	content: '';
+    /*絶対配置で位置を指定*/
+ 	position: absolute;
+ 	top: 0;
+ 	left: 0;
+ 	z-index: 2;
+    /*色や形状*/
+ 	background:#1a1a1a;/*背景色*/
+ 	width: 100%;
+	height: 100%;
+    /*アニメーション*/
+ 	transition: transform .6s cubic-bezier(0.8, 0, 0.2, 1) 0s;
+ 	transform: scale(0, 1);
+	transform-origin: right top;
+}
+
+/*hoverした際の形状*/
+.bgleft:hover:before{
+	transform-origin:left top;
+	transform:scale(1, 1);
+}
